@@ -7,12 +7,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./vitrine-servidores.svg" alt="Uma casinha de blocos sobre um gramado ao anoitecer." width="384"><br>
+      <img src="./casinha-de-carvalho.jpg" alt="Casa de Minecraft feita de carvalho e pedregulho, com uma trilha até a porta." width="384"><br>
       <strong>Monte seu servidor</strong><br>
       Encontre o plugin certo pela versão, plataforma e dependências.
     </td>
     <td width="50%" valign="top">
-      <img src="./vitrine-criadores.svg" alt="Um livro aberto iluminado por uma lanterna na bancada da oficina." width="384"><br>
+      <img src="./livro-da-oficina.jpg" alt="Livro marrom de Minecraft fechado na bancada, ao lado de uma lanterna azul." width="384"><br>
       <strong>Mostre o que você criou</strong><br>
       Apresente seu plugin em ação, com guia de instalação e histórico de versões.
     </td>
