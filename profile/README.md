@@ -1,4 +1,4 @@
-<p align="center"><img src="./banner-github.svg" alt="KnowPlugins — Plugins para mundos melhores." width="960"></p>
+<p align="center"><img src="./oficina-ao-anoitecer.webp" alt="Oficina iluminada por uma lanterna azul num vale de Minecraft ao anoitecer." width="960"></p>
 
 # KnowPlugins
 
