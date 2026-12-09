@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="KnowPlugins — Plugins para mundos melhores"><title>KnowPlugins</title>
+<defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M0 25V0h25" stroke="#222557" fill="none"/></pattern></defs>
+<rect width="1200" height="380" rx="22" fill="#01010D"/><path d="M680 0h498q22 0 22 22v336q0 22-22 22H580Z" fill="#0B0D2B"/><path d="M680 0h498q22 0 22 22v336q0 22-22 22H580Z" fill="url(#grid)"/>
+<path transform="translate(61 37) scale(.54)" d="M37 75 C37 61 29 58 25 51 C13 32 28 16 47 16 C66 16 81 32 69 51 C65 58 57 61 57 75 Z M39 83h16 M43 91h8 M47 3v5 M73 11l-4 5 M84 36h-5 M10 36h5 M21 11l4 5" fill="none" stroke="#39DCFF" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="127" y="74" font-size="36" font-weight="700" fill="white">KnowPlugins</text><text x="66" y="170" font-size="60" font-weight="700" fill="white">Plugins para</text><text x="66" y="240" font-size="60" font-weight="700" fill="#39DCFF">mundos melhores.</text><text x="66" y="308" font-size="19" fill="#ACB7E3">Marketplace de plugins para Minecraft · em desenvolvimento</text></g>
+<g fill="#252889" stroke="#676EE0" stroke-width="1.4"><path d="m927 69 117 57-117 57-117-57Z"/><path d="m1064 224 70 34-70 34-70-34Z"/><path d="m797 242 47 23-47 23-47-23Z"/></g>
+<path d="m810 126 117 57v77l-117-57Z M994 258l70 34v46l-70-34Z M750 265l47 23v31l-47-23Z" fill="#171B54" stroke="#676EE0" stroke-width="1.4"/>
+<path d="m927 183 117-57v77l-117 57Z M1064 292l70-34v46l-70 34Z M797 288l47-23v31l-47 23Z" fill="#111840" stroke="#676EE0" stroke-width="1.4"/>
+</svg>
