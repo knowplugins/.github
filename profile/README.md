@@ -12,7 +12,7 @@
       Encontre o plugin certo pela versão, plataforma e dependências.
     </td>
     <td width="50%" valign="top">
-      <img src="./livro-da-oficina.jpg" alt="Livro marrom de Minecraft fechado na bancada, ao lado de uma lanterna azul." width="384"><br>
+      <img src="./livro-na-janela.jpg" alt="Livro marrom de Minecraft sobre uma bancada, iluminado por uma janela de quatro painéis." width="384"><br>
       <strong>Mostre o que você criou</strong><br>
       Apresente seu plugin em ação, com guia de instalação e histórico de versões.
     </td>
